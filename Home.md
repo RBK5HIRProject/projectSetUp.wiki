@@ -10,31 +10,29 @@ Staffs can utilize the app to assign additional instruction
 
 ## Timeline
 
-#### Phase One `Individual` (Dec 8th - 13th)
+#### Phase One `Individual` (Dec 15th - 20th)
 
 Sprints | Targets | Time
 --- | --- | ---
-Saturday - Sunday | Individually think through the app, study React Native  | 7 Hrs 
-Monday - Tuesday | Build a React Native MVP following online tutorial   |  7 Hrs 
-Wednesday - Thursday |   Allocate roles, set up develop environments   |  6 Hrs 
+Saturday - Sunday | Build a React Native APP following online tutorial  | 7 Hrs 
+Monday - Tuesday |  Allocate roles, set up develop environments  |  7 Hrs 
+Wednesday - Thursday |   Build the MVP   |  6 Hrs 
 
 ---
-#### Phase Two `Group` (Dec 15th - 20th)
+#### Phase Two `Group` (Dec 22nd - 27th)
 
 Sprints | Targets | Time
 --- | --- | ---
-Saturday - Sunday | Build a deployable app with desired style | 7 Hrs 
-Monday - Tuesday |  **Present app to Management and other teams for review, reiterate base on feedback**  |  7 Hrs 
-Wednesday - Thursday |   Finalize the structure of the app, each HIR choose their features/Sprints   |  6 Hrs 
+Saturday - Sunday |   **Present app to Management and other teams for review, reiterate base on feedback**   | 7 Hrs 
+Monday - Tuesday | Finalize the structure of the app, each HIR choose their features/Sprints |  7 Hrs 
+Wednesday - Thursday |   Start developing individual sprints and features   |  6 Hrs 
 
 ---
-#### Phase Three `Individual & Group` (Dec 22nd - Jan 3rd)
+#### Phase Three `Individual & Group` (Dec 29th - Jan 3rd)
 
 Sprints | Targets | Time
 --- | --- | ---
-Saturday - Tuesday |  Develop two Learn Sprints, or develop one standalone feature | 14 Hrs 
-Wednesday - Sunday | Develop two Learn Sprints, or develop one integrated feature  |  14 Hrs 
-Monday - Tuesday |   Finalize individual work   |  7 Hrs 
+Saturday - Tuesday |  Develop two Learn Sprints, or develop one feature | 14 Hrs 
 Wednesday - Thursday |   **Integrate All Sprints & new features** |  6 Hrs 
 
 ---
@@ -54,9 +52,8 @@ Additional Time | Q&A testing, upgrade individual sprints, or develop additional
 **Sprints:** pre-course week 1, pre-course week 2, pre-course week 3, pre-course week 4, pre-course review, data modeling and classes, data structures and complexity analysis, inheritance patterns, algorithms, browser apps and Ajax, MVC and Backbone, ES6 APIs and React, Angular JS, servers and Node, servers side techniques, databases, authentication and full stack, full stack review, deployment and build tools, Docker & AWS, Java, Job Search
 
 ## Scrum Guidelines
-2-day sprints between Dec 8th to Dec 20th  
-4-day sprints between Dec 22nd to Dec 30th  
-2-day sprints between Dec 31st to Jan 10th  
+Mostly 2-day sprints with 15 mins Stand Up meetings on the 2nd day of each sprint    
+StandUp: Talk about what you accomplished in the last 2 days, what you want to accomplish in the next 2 days, what do you foresee your challenges will be, and what help would you need from the rest of the team.   
 
 The `Time` section of the sprint tables are recommended hours to spend.   
 Please prioritize your own work shifts, help-desks, RBK assignments, and family commitments over this projects. And choose the feature/sprint difficulty based on your available time.   
