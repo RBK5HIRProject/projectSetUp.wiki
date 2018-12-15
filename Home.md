@@ -14,8 +14,8 @@ Staffs can utilize the app to assign additional instruction
 
 Sprints | Targets | Time
 --- | --- | ---
-Saturday - Sunday | Build a React Native APP following online tutorial  | 7 Hrs 
-Monday - Tuesday |  Allocate roles, set up develop environments  |  7 Hrs 
+Saturday - Monday | Build a React Native APP following online tutorial  | 7 Hrs 
+Tuesday |  Allocate roles, set up develop environments  |  7 Hrs 
 Wednesday - Thursday |   Build the MVP   |  6 Hrs 
 
 ---
